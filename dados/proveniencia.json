@@ -1,0 +1,1122 @@
+{
+  "sim_1999": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr99.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T18:51:31-03:00",
+    "bytes": 65695,
+    "sha256": "5363f46baf11abd695672f372708c3f00041ee10dca0751eda282310644df93a"
+  },
+  "sim_2000": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr00.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T18:55:33-03:00",
+    "bytes": 67752,
+    "sha256": "7299e7ebc4968c76414e2f424d71a9a8fb363857a766de11e3407f8c0a29d06f"
+  },
+  "sim_2001": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr01.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:23-03:00",
+    "bytes": 70243,
+    "sha256": "fe54b70036623cc989be077d9572e0719048725d24d1d84856d7e4755fb29db4"
+  },
+  "sim_2002": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr02.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:26-03:00",
+    "bytes": 73223,
+    "sha256": "cb5b9926d2994c367da4e8933b11d78fa72c34b350c4e899e1ef708efb1fe52b"
+  },
+  "sim_2003": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr03.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:28-03:00",
+    "bytes": 75242,
+    "sha256": "6c02cc632d90797bd5ced5a829eacc5d2d6ab42d55fc6ebc534970f7f28c082d"
+  },
+  "sim_2004": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr04.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:29-03:00",
+    "bytes": 78008,
+    "sha256": "57f9c06d671d998bf0609bfee0d05f5f9df33976a6d5453850d0760e6e88163a"
+  },
+  "sim_2005": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr05.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:30-03:00",
+    "bytes": 79059,
+    "sha256": "f13189a50a19612725d4c5ec0c4e3ec419ca450eb98a52a06c7a6357de21bc80"
+  },
+  "sim_2006": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr06.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:32-03:00",
+    "bytes": 80252,
+    "sha256": "aa97953090e239dc2556c826194955be7f54f9bfe1d435eaef3ee3ba31413c6d"
+  },
+  "sim_2007": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr07.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:33-03:00",
+    "bytes": 79803,
+    "sha256": "fc4de734de5aef111479ca5070abe6ebc3ad21f47e8e9e05725d3152dc3a2e8a"
+  },
+  "sim_2008": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr08.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:34-03:00",
+    "bytes": 82321,
+    "sha256": "b71041bddc110d934c1e2ad5954619a81f96147261ec03c688cf19e2c5a5adeb"
+  },
+  "sim_2009": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr09.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:36-03:00",
+    "bytes": 84553,
+    "sha256": "78c12eae5f8959fc467f83fd328e585ea36dd067c3d463ac2a3179f0044c4e77"
+  },
+  "sim_2010": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr10.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:37-03:00",
+    "bytes": 84731,
+    "sha256": "f34d6213560c1a1e54a80217f0a0ea3b304c8552f3e5d3e89dd635c55d34b052"
+  },
+  "sim_2011": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr11.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:39-03:00",
+    "bytes": 85211,
+    "sha256": "c62c19cbb90fbf57a15149a2b4fda48d2bcd4aa789f5e6667e57b0bebb58442f"
+  },
+  "sim_2012": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr12.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:40-03:00",
+    "bytes": 87964,
+    "sha256": "17c04150c576188033cc7dbd4d5aadb75853d00c94e943bef1a27155b435dd42"
+  },
+  "sim_2013": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr13.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:41-03:00",
+    "bytes": 88866,
+    "sha256": "e5426e5e3c723f37e9cd8a3b9c5cb490b2470ef1fbc459a02185b079f6778b22"
+  },
+  "sim_2014": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr14.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:43-03:00",
+    "bytes": 90524,
+    "sha256": "c0778ef7c1e8bc08d85264386110bdfd3b382937ed79b86ccfe928322398f544"
+  },
+  "sim_2015": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr15.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:44-03:00",
+    "bytes": 92833,
+    "sha256": "0c948f36312f8b14c223c004a6d46227c30f5e0d5c4f92feb67ee8541117a09b"
+  },
+  "sim_2016": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr16.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:46-03:00",
+    "bytes": 95585,
+    "sha256": "c9a8c1e60d9cd96eae4d0e8da7794d1ecfcb259ac74249b10a3e053402e1e16a"
+  },
+  "sim_2017": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr17.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:47-03:00",
+    "bytes": 97501,
+    "sha256": "e9e2ab13cf399b02b093789cece86eec6c6a7b3be7fa2806c619eb7ad8f96c0d"
+  },
+  "sim_2018": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr18.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:48-03:00",
+    "bytes": 93405,
+    "sha256": "4f25977c597eb24d0dbb4cebfb14a59e828d576de17ae10afd906eb215793323"
+  },
+  "sim_2019": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr19.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:50-03:00",
+    "bytes": 92348,
+    "sha256": "49fcfd8c85b0da031cfba3bc5a4274854b140ae512f2b563a4548339380685af"
+  },
+  "sim_2020": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr20.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:51-03:00",
+    "bytes": 93936,
+    "sha256": "b95ed084820dea737795e972999792d69db61ed0bd6547c6cb1da364a74ff392"
+  },
+  "sim_2021": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr21.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:53-03:00",
+    "bytes": 94241,
+    "sha256": "ae19b03844e8716b0cde1e3094d972e64ef030b3a0201af48ec478e22818b1cb"
+  },
+  "sim_2022": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr22.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:54-03:00",
+    "bytes": 93178,
+    "sha256": "abfcb91d8e18c3c746e5e609ff30672d738db1372f9657446bffac4c55515905"
+  },
+  "sim_2023": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr23.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:56-03:00",
+    "bytes": 93361,
+    "sha256": "b82d2237cdb3571c3f37b6c31af0fd93f426dca29fab5d0c01df33c4df0cd3f8"
+  },
+  "sim_2024": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr24.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:57-03:00",
+    "bytes": 91674,
+    "sha256": "f5dba2462bd5147fe23fe438acfbfd28da3781c63e0a590fc2ccb67e8d17346a"
+  },
+  "sim_2025": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sim/cnv/ext10br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "Óbitos_p/Ocorrênc",
+        "Arquivos": "extbr25.dbf",
+        "SGrupo_CID10": "27"
+      }
+    },
+    "consultado_em": "2026-12-06T19:04:58-03:00",
+    "bytes": 87970,
+    "sha256": "9ade9bbf3b51654a12cfd9db16051a88a8c3f32b629db53c9adb84de2e096313"
+  },
+  "ibge_6579_periodos": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos"
+    },
+    "consultado_em": "2026-12-06T19:04:59-03:00",
+    "bytes": 1343,
+    "sha256": "a64fcf07c29f10eb88b3abe3ed4b67addf6900ad0525988b8f8b84fe4664c2e2"
+  },
+  "pop_ibge_2000": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/202/periodos/2000/variaveis/93?localidades=N6[all]",
+      "tabela_sidra": 202
+    },
+    "consultado_em": "2026-12-06T19:05:00-03:00",
+    "bytes": 688424,
+    "sha256": "4c89980fe4502fde004c42b959c1930c32fdbbfb1a5987801a38a42af4814aec"
+  },
+  "pop_ibge_2001": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2001/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:00-03:00",
+    "bytes": 689127,
+    "sha256": "2975ae4100f41651efe207b3b78015219c0f61e8ee9df92f14a24af76f43fd37"
+  },
+  "pop_ibge_2002": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2002/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:00-03:00",
+    "bytes": 689139,
+    "sha256": "4451fbf53fa325dc2c480e32afde7a89a98d43f927f212d1d471ae018beda089"
+  },
+  "pop_ibge_2003": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2003/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:01-03:00",
+    "bytes": 689157,
+    "sha256": "dc1a0f34f48ca5ee878c73537fa2b406a780a27b1e979bfd376ba1ca1d5ab1ce"
+  },
+  "pop_ibge_2004": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2004/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:01-03:00",
+    "bytes": 689186,
+    "sha256": "4250a5abe0fb071e3db5542019f026b2d3728f0f7b1b37a4007cfbfefeabecec"
+  },
+  "pop_ibge_2005": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2005/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:02-03:00",
+    "bytes": 689191,
+    "sha256": "36467540eb23e28ae6b7b388c7c6076276271890d1af46a9b861ffcb0c55ee4b"
+  },
+  "pop_ibge_2006": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2006/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:02-03:00",
+    "bytes": 689212,
+    "sha256": "b2d87ab673d20333d5ec5e4c19bc31fedee2827a90c68c753c70e72605bff4c9"
+  },
+  "pop_ibge_2007": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/793/periodos/2007/variaveis/93?localidades=N6[all]",
+      "tabela_sidra": 793
+    },
+    "consultado_em": "2026-12-06T19:05:03-03:00",
+    "bytes": 688367,
+    "sha256": "fdea2805f61886919656f52cc3744eaf4ff511a4c84fba05df849992b2150108"
+  },
+  "pop_ibge_2008": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2008/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:03-03:00",
+    "bytes": 689321,
+    "sha256": "d7fae7c75383e2313f978d9735503d15e5a66a983aaf7dcc70f010c23248fe7e"
+  },
+  "pop_ibge_2009": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2009/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:04-03:00",
+    "bytes": 689334,
+    "sha256": "446129fd4d2189f7a1d7f016f0d21e51663e3e1f454d04cb41fc818a529de246"
+  },
+  "pop_ibge_2010": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/202/periodos/2010/variaveis/93?localidades=N6[all]",
+      "tabela_sidra": 202
+    },
+    "consultado_em": "2026-12-06T19:05:04-03:00",
+    "bytes": 688728,
+    "sha256": "71492b957175dcab268ad42a6212d6f46d501c36037e1d7d934b672e0a35be39"
+  },
+  "pop_ibge_2011": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2011/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:05-03:00",
+    "bytes": 689393,
+    "sha256": "761e610175902e64bc3d05fa244ebb6305f024086668c7382466b8400b01e8cf"
+  },
+  "pop_ibge_2012": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2012/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:05-03:00",
+    "bytes": 689402,
+    "sha256": "f6b97d78899e608fa33feb1f4aaaa8913e79eda7016418062e5cdea398e5da5f"
+  },
+  "pop_ibge_2013": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2013/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:05-03:00",
+    "bytes": 689449,
+    "sha256": "9ccd53ff8045c6ec4861620e8e3591d3ab7f9982fcb6e046e5e49211b5e0bc8b"
+  },
+  "pop_ibge_2014": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2014/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:06-03:00",
+    "bytes": 689466,
+    "sha256": "c84c29abd8acc4679969743a788aea07efacbee2ee7ce53146fe15e29ce3e48e"
+  },
+  "pop_ibge_2015": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2015/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:07-03:00",
+    "bytes": 689477,
+    "sha256": "03a24c5bbc3593668fbd6b1a84e2d2d69bfc244807c69874790932360e03fb69"
+  },
+  "pop_ibge_2016": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2016/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:07-03:00",
+    "bytes": 689487,
+    "sha256": "21fce6b3ace6332997a1788f74a32ace9396d29496dd1f1ccabbefcf59023644"
+  },
+  "pop_ibge_2017": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2017/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:08-03:00",
+    "bytes": 689484,
+    "sha256": "733a4b517c6bd30767e8a12712c5425841af81ba93e2166bfddc8e7f15fab26e"
+  },
+  "pop_ibge_2018": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2018/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:08-03:00",
+    "bytes": 689481,
+    "sha256": "ca2f9e9c5d39c717b6bdeba8636633d460ef0cdab50f5b09dcecd6425aba7b70"
+  },
+  "pop_ibge_2019": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2019/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:09-03:00",
+    "bytes": 689496,
+    "sha256": "b3dcc0dd0708206a0a036cb6c4a4420be3fdb3dd0ea075c950224a3b3b512604"
+  },
+  "pop_ibge_2020": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2020/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:09-03:00",
+    "bytes": 689500,
+    "sha256": "9e69e848213dda628e2260d2b3b30806da94a969f9c56df6a5bae3e8b39a89c2"
+  },
+  "pop_ibge_2021": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2021/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:09-03:00",
+    "bytes": 689498,
+    "sha256": "cbd91af7081c16b406a79535822d75258a7da86cc51320c07aef940c3be74ffc"
+  },
+  "pop_ibge_2022": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709/periodos/2022/variaveis/93?localidades=N6[all]",
+      "tabela_sidra": 4709
+    },
+    "consultado_em": "2026-12-06T19:05:10-03:00",
+    "bytes": 689303,
+    "sha256": "a655584dff46e1c72651a6f752d4315a93817c2a611d12e4f9dd72c8a6e7dcde"
+  },
+  "pop_ibge_2024": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2024/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:10-03:00",
+    "bytes": 689492,
+    "sha256": "08c6f2c3c145696401b4467849c7d0e16602cd7908e95742c77e13abe43dd795"
+  },
+  "pop_ibge_2025": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2025/variaveis/9324?localidades=N6[all]",
+      "tabela_sidra": 6579
+    },
+    "consultado_em": "2026-12-06T19:05:10-03:00",
+    "bytes": 689492,
+    "sha256": "89f529e9b5b3a9be71478eaa1885de98e6be420ebb9737dc366dff0c21feb853"
+  },
+  "pop_ms_1999": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popbr.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "popbr99.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:12-03:00",
+    "bytes": 157942,
+    "sha256": "521969ef4a1f18c406e4d63c010692d01e176a136f55eb0b1ee2c624f736c89f"
+  },
+  "pop_ms_2000": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop00.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:14-03:00",
+    "bytes": 159538,
+    "sha256": "917b799123fc601901c3b218f724ebe10621b09bbddb5d3ff92737c290eee2f9"
+  },
+  "pop_ms_2001": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop01.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:16-03:00",
+    "bytes": 159560,
+    "sha256": "ed5fdc3c262ae557bf862bb440eea8c103b5cac1fdeea22cdc60371886900ccc"
+  },
+  "pop_ms_2002": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop02.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:18-03:00",
+    "bytes": 159586,
+    "sha256": "65be825d84c5a9d4db380f4bd5228d1b447dd96f17c5a74cd68878cbf02adbc3"
+  },
+  "pop_ms_2003": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop03.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:20-03:00",
+    "bytes": 159611,
+    "sha256": "4271aedff2aa72d04bfabc6d41aafce8c0055b889a361492d8dc6c6119f60697"
+  },
+  "pop_ms_2004": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop04.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:22-03:00",
+    "bytes": 159630,
+    "sha256": "a6552f6ba9d5f26cc4e8a5c4b7c87cdbf78b2ed45bd9b05e8c9d53788f9202d8"
+  },
+  "pop_ms_2005": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop05.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:24-03:00",
+    "bytes": 159653,
+    "sha256": "41af4dcec39cc699aa3aabc59b89a8f60b15d4107de3eec6bf5a1ed58e4b52e5"
+  },
+  "pop_ms_2006": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop06.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:26-03:00",
+    "bytes": 159669,
+    "sha256": "890dbfc05a9e99de76dad5f689aeec5e030fc4f4c6c952f11fd810f44b31a092"
+  },
+  "pop_ms_2007": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop07.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:28-03:00",
+    "bytes": 159701,
+    "sha256": "ad4e2845c24d6681e58520be33097c35ea5753f150aca26a1e4dea869db72448"
+  },
+  "pop_ms_2008": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop08.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:30-03:00",
+    "bytes": 159739,
+    "sha256": "e1615798eac5117ff7360bc349fff32dc68372fee08deec27f16b765fe7038a9"
+  },
+  "pop_ms_2009": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop09.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:32-03:00",
+    "bytes": 159760,
+    "sha256": "53668e030c408dff3b56bcbc32f9d2884ad59e1eb9429901a6d8c599e022bbce"
+  },
+  "pop_ms_2010": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop10.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:35-03:00",
+    "bytes": 159775,
+    "sha256": "fbe0a79c5d6ed6a421b4d16475e7725f509d2e4abc0076cba66f27d78c5ccb5a"
+  },
+  "pop_ms_2011": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop11.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:37-03:00",
+    "bytes": 159783,
+    "sha256": "c7e475b076c0764a260b61b1aae8362aafbcf8066511f0909b79da6f08af686f"
+  },
+  "pop_ms_2012": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop12.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:39-03:00",
+    "bytes": 159789,
+    "sha256": "b543feea083a485cc34a341332ee06ef0daa4644cbf23aa11b67da22e4e22827"
+  },
+  "pop_ms_2013": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop13.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:41-03:00",
+    "bytes": 159798,
+    "sha256": "1cbfaeac75cf95915a915f2cff4523b910fbe55e34273081919c69aa42c430ee"
+  },
+  "pop_ms_2014": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop14.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:43-03:00",
+    "bytes": 159815,
+    "sha256": "daf28e74b371bfa9eec0c4973a865760b58f844ad866b79dc25692b2391cf1d8"
+  },
+  "pop_ms_2015": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop15.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:45-03:00",
+    "bytes": 159826,
+    "sha256": "58e53ee123b7e0bebabf9660f15f6e4d9c434284cd003d8275ebd837aa26e902"
+  },
+  "pop_ms_2016": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop16.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:47-03:00",
+    "bytes": 159836,
+    "sha256": "7aadaf26872a685b2a4c98134229a128c03fce3d34a95ec1cd2ad248a1ce8b7e"
+  },
+  "pop_ms_2017": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop17.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:49-03:00",
+    "bytes": 159845,
+    "sha256": "243d1714d7abf7479151aeb617de2d4806a1ae3d91e621ffb28f0eccbfec1e72"
+  },
+  "pop_ms_2018": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop18.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:51-03:00",
+    "bytes": 159854,
+    "sha256": "b61b7d16c214f542f571a8cf6e5195d8ed86515b0726986c0307cf568b07bb7d"
+  },
+  "pop_ms_2019": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop19.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:53-03:00",
+    "bytes": 159861,
+    "sha256": "94c71512e8228ffcd31200c12a1f8a5ea34818d3ed0d4dc36ec943d02db22feb"
+  },
+  "pop_ms_2020": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop20.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:55-03:00",
+    "bytes": 159872,
+    "sha256": "b2b4121b6148ba1358319e98ddf676e62378631f0572cb92909cd94a7d55ce00"
+  },
+  "pop_ms_2021": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop21.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:05:57-03:00",
+    "bytes": 159873,
+    "sha256": "b209aa573243d092728f74389e84253c438732118b778e0d574a81081ecec450"
+  },
+  "pop_ms_2022": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop22.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:06:00-03:00",
+    "bytes": 159869,
+    "sha256": "2a4297fc1567de02998706ce1e44b2d347127bd5e4c1317a9c8f4b0520f0b9bb"
+  },
+  "pop_ms_2023": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop23.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:06:02-03:00",
+    "bytes": 159864,
+    "sha256": "4bd3d99e507bbc67ca7c1f2b86236c295b738a81d3f3d5e488268169ba6ac54d"
+  },
+  "pop_ms_2024": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop24.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:06:04-03:00",
+    "bytes": 159867,
+    "sha256": "0e14e4907b6c39098b214946f6d2e65b3ba7dac87a2e501ed2140fa1ccf9ec55"
+  },
+  "pop_ms_2025": {
+    "fonte": {
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?ibge/cnv/popsvs2024br.def",
+      "consulta": {
+        "Linha": "Município",
+        "Coluna": "--Não-Ativa--",
+        "Incremento": "População_residente",
+        "Arquivos": "pop25.dbf"
+      }
+    },
+    "consultado_em": "2026-12-06T19:06:06-03:00",
+    "bytes": 159903,
+    "sha256": "e5cb77e2a04d57d784382a54d15680d309e5934fee6e37778b1542a9cdd27489"
+  },
+  "regic_2018": {
+    "fonte": {
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/divisao_regional/regioes_de_influencia_das_cidades/Regioes_de_influencia_das_cidades_2018_Resultados_definitivos/base_tabular/REGIC2018_Municipios_Hierarquia_e_regiao.xlsx"
+    },
+    "consultado_em": "2026-12-06T19:06:07-03:00",
+    "bytes": 491476,
+    "sha256": "f1d29395964e4827d8294d27b57bcffb36fc47918f91b8ecee4efdbac1cda03e"
+  },
+  "sinesp_2015": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2015.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:49:16-03:00",
+    "bytes": 25361724,
+    "sha256": "6782c5b514de451b4ab3a5e11a48d495675c06926cc5aac3d774fb9be274a23e"
+  },
+  "sinesp_2016": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2016.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:49:20-03:00",
+    "bytes": 26504426,
+    "sha256": "cf438b1b78c1206c400c35e2cc1986c77b702df8a99ab99f3e723f549b19c876"
+  },
+  "sinesp_2017": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2017.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:49:25-03:00",
+    "bytes": 24093301,
+    "sha256": "90c0c5e692bd042f7f1f59b84cf4e162e692bcd3bc53caf7f3d0dc442536bffd"
+  },
+  "sinesp_2018": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2018.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:49:29-03:00",
+    "bytes": 24187588,
+    "sha256": "4557901fdb511e8c514201513612016f45db613a1b51c16c4b8a89f5466db285"
+  },
+  "sinesp_2019": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2019.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:49:33-03:00",
+    "bytes": 24290811,
+    "sha256": "37eec76929f03b99a82df8dade0b7b7da9d29f31717cd95dec232af80ff23fda"
+  },
+  "sinesp_2020": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2020.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:49:37-03:00",
+    "bytes": 24285372,
+    "sha256": "289e8f904a7e4de7a159d77fd0fb91a9d716f9b25e0270af4a43ad04eaa8743c"
+  },
+  "sinesp_2021": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2021.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:49:53-03:00",
+    "bytes": 24343523,
+    "sha256": "fa43fbdd5ba4650936a8428ab61d0ac2b0b3c208742730df7b9e5830e4b32540"
+  },
+  "sinesp_2022": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2022.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:49:57-03:00",
+    "bytes": 24358954,
+    "sha256": "dd3ff3a92b8ef30b53ac7d4b2ea8aec17a3cdd1c0baa5c02e7f51aef06e9f491"
+  },
+  "sinesp_2023": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2023.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:50:02-03:00",
+    "bytes": 24378571,
+    "sha256": "7a27c98f8db15950ade62fa30d88cfeffdae2b809971b5797328e09775645b99"
+  },
+  "sinesp_2024": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2024.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:50:06-03:00",
+    "bytes": 24388242,
+    "sha256": "dea50c190c80295863d98e3fe755518715eeb831901a642842010a881e68c280"
+  },
+  "sinesp_2025": {
+    "fonte": {
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/download/dnsp-base-de-dados/bancovde-2025.xlsx/@@download/file"
+    },
+    "consultado_em": "2026-12-06T19:50:10-03:00",
+    "bytes": 26644170,
+    "sha256": "fe56a4b353942cba5992a044e1ffd185ab87039b7569a0bedee5796394dc4e90"
+  },
+  "anuario_2026": {
+    "fonte": {
+      "url": "https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.xlsx"
+    },
+    "consultado_em": "2026-12-07T17:36:13-03:00",
+    "bytes": 1416758,
+    "sha256": "6b01f4edfa3922cdbcbe46789b1c436a862fee63f9b1f5a712362000dc784f21"
+  }
+}
