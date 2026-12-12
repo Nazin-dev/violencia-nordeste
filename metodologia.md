@@ -43,11 +43,11 @@ A consulta exata de cada arquivo, com o tamanho e a impressão digital SHA-256, 
 
 ## Como refazer
 1. Abra [`trabalho-final-nailton.ipynb`](trabalho-final-nailton.ipynb) no Colab ([link direto](https://colab.research.google.com/github/Nazin-dev/violencia-nordeste/blob/main/trabalho-final-nailton.ipynb)) e use **Ambiente de execução → Executar tudo**.
-2. O notebook usa a cópia das bases deste repositório e confere a impressão digital de cada arquivo; se a cópia não estiver disponível, baixa das fontes oficiais nos endereços acima. Ele refaz a tabela de análise, todos os números e os gráficos da página (`img/`) e as tabelas de cada gráfico (`dados/graficos/`).
+2. O notebook usa a cópia das bases deste repositório e confere a impressão digital de cada arquivo; se a cópia não estiver disponível, baixa das fontes oficiais nos endereços acima. Ele refaz a tabela de análise, todos os números e as tabelas de cada gráfico (`dados/graficos/`). A página desenha os gráficos a partir dessas tabelas com a biblioteca D3 (`graficos.js`); o notebook também salva uma versão em imagem de cada gráfico (`img/`).
 
 ## Uso de IA
 **São meus:** a motivação, o tema, a pergunta, o público e o recorte; a ideia de comparar o Nordeste com o resto do Brasil e de olhar a diferença entre capitais e interior; e todas as escolhas entre as opções apresentadas: a comparação ano a ano, o indicador, grupos de cidades, gráficos, achados e a ideia central do roteiro.
 
-**Do Claude (Anthropic):** pesquisou as bases de dados (DATASUS, IBGE, Sinesp) e as regras de cada etapa; apresentou opções, com uma recomendação, para eu decidir; escreveu e conferiu o código do notebook; e redigiu os registros e os textos da página a partir das minhas respostas e decisões.
+**Do Claude (Anthropic):** pesquisou as bases de dados (DATASUS, IBGE, Sinesp) e as regras de cada etapa; apresentou opções, com uma recomendação, para eu decidir; escreveu e conferiu o código do notebook e dos gráficos; e redigiu os registros e os textos da página a partir das minhas respostas e decisões.
 
 A responsabilidade pelo conteúdo é minha.

@@ -12,7 +12,9 @@ Trabalho final de Tópicos Especiais I (IFPI, Campus São Raimundo Nonato, 2026)
 
 ## O que há aqui
 
-- `index.html`: a página que conta a história (publicada pelo GitHub Pages), com os gráficos em `img/`.
+- `index.html`: a página que conta a história (publicada pelo GitHub Pages).
+- `graficos.js`: desenha os gráficos interativos da página com D3, a partir de `dados/graficos/`.
+- `img/`: versão em imagem de cada gráfico, salva pelo notebook.
 - `metodologia.md`: fontes, checagem, decisões e uso de IA.
 - `trabalho-final-nailton.ipynb`: ficha, obtenção e checagem dos dados, análise, roteiro e os gráficos da página.
 - `dados/graficos/`: a tabela de cada gráfico da página, em CSV.

@@ -34,6 +34,37 @@ figure{margin:20px 0;background:#fff;border:1px solid var(--linha);border-radius
 .menu th{position:sticky;top:0;background:#f4efe5;font-weight:600;white-space:normal;vertical-align:bottom}
 .menu .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:4px 0 8px;font-size:14px}
 .menu select{font:inherit;padding:3px 6px}
+.viz{padding:16px 16px 10px}
+.gtitulo{font:700 17px/1.35 system-ui,sans-serif;color:var(--titulo);margin:0 0 2px}
+.gsub{font-size:14px;line-height:1.4;color:var(--suave);margin:0 0 10px}
+.gnota{font-size:12.5px;color:#8a8478;margin:6px 0 0}
+.area svg{display:block;width:100%;height:auto;overflow:visible}
+.area text{font-family:system-ui,sans-serif;font-size:12.5px;fill:#3a3a3a}
+.eixo path{display:none}.eixo text{fill:#77716a;font-size:12px}
+.grade line{stroke:#ece6da}
+.rotulo{font-weight:700;font-size:13px}
+.categoria{font-size:13.5px}
+.valor{font-size:13.5px}
+.dentro{font-weight:700;font-size:13px}
+.anotacao line{stroke:#141414;stroke-width:.8}
+.anotacao text{font-size:12.5px;fill:#141414}
+.regua{stroke:#141414;stroke-width:.8;stroke-dasharray:3 3}
+.legenda{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--suave);margin:4px 0 8px}
+.legenda i{display:inline-block;width:14px;height:10px;margin-right:6px;border:1px solid #d6d0c4;vertical-align:-1px}
+.mapa-topo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-bottom:6px}
+.mapa-resumo{margin:0;font-size:14.5px;color:var(--texto)}
+.laranja{color:var(--destaque)}
+.botoes{display:inline-flex;border:1.5px solid var(--destaque);border-radius:20px;overflow:hidden}
+.botoes button{font:600 14px system-ui,sans-serif;border:0;background:#fff;color:var(--destaque);padding:6px 14px;cursor:pointer}
+.botoes button.ativo{background:var(--destaque);color:#fff}
+.mun{stroke:#fff;stroke-width:.25}
+.mapa .area-svg,.mapa-area svg{overflow:hidden}
+.uf{fill:none;stroke:#4d4d4d;stroke-width:.9;pointer-events:none}
+.mun-destaque{fill:none;stroke:#141414;stroke-width:2;pointer-events:none}
+.dica{position:fixed;z-index:30;pointer-events:none;background:#141414;color:#fff;font:13px/1.45 system-ui,sans-serif;padding:8px 11px;border-radius:6px;opacity:0;transition:opacity .12s;max-width:260px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.dica i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.dica span{color:#bdb6a8;font-size:12px}
+.erro{font-size:14px;color:var(--suave)}
 .fonte,.ler{font-size:15px;color:var(--suave)}
 .ler{border-left:3px solid var(--linha);padding-left:12px}
 .hipoteses{background:#fff;border:1px solid var(--linha);border-radius:6px;padding:16px 20px;margin:24px 0}
@@ -103,7 +134,12 @@ nav.quadros a:hover span,nav.quadros a:focus-visible span{opacity:1}
 <span class="num">QUADRO 2 · A VIRADA DE 2007</span>
 <h2>O Nordeste passou o resto do Brasil em 2007; até 2016–2018, sua taxa subiu 133%, enquanto a do resto do país caiu 19%</h2>
 <p>A virada não foi de um ano para o outro. A taxa do Nordeste subiu sem parar por quase duas décadas e chegou ao pico em 2016–2018, com 44,9 mortes por 100 mil (no ano de 2017 sozinho, foram 48,7). No mesmo tempo, o resto do Brasil ficou estável e depois caiu.</p>
-<figure><a href="img/quadro2.png" title="Abrir o gráfico em tamanho cheio"><img src="img/quadro2.png" alt="Gráfico de linha de 2001 a 2025: a taxa do Nordeste sobe de 19,3 para 44,9 em 2016–2018 e cai para 31,1; a do resto do Brasil fica perto de 24 e cai para 14,0. As linhas se cruzam em 2007."></a></figure>
+<figure class="viz">
+<p class="gtitulo">O Nordeste passou o resto do Brasil em 2007 e hoje tem 2,2 vezes a taxa dele</p>
+<p class="gsub">Mortes por agressão por 100 mil habitantes, média móvel de 3 anos (2001 = 1999–2001), 2001 a 2025</p>
+<div class="area" id="g2" role="img" aria-label="Gráfico de linha de 2001 a 2025: a taxa do Nordeste sobe de 19,3 para 44,9 em 2016–2018 e cai para 31,1; a do resto do Brasil fica perto de 24 e cai para 14,0. As linhas se cruzam em 2007."></div>
+<p class="gnota">Passe o mouse ou toque no gráfico para ver os valores.</p>
+</figure>
 <div class="menu">
 <details><summary>Como ler este gráfico</summary><p>Cada linha vai de 2001 a 2025, e o valor de cada ano é a média móvel dos 3 anos que terminam nele (2001 = 1999–2001), para tirar a oscilação de um ano para o outro. O ponto preto marca 2007, quando o Nordeste passa o resto do Brasil. Os pontos vazados, no fim das linhas, são o último valor (2023–2025), que inclui 2025, ainda preliminar. O gráfico não diz por que as taxas subiram ou caíram.</p></details>
 <details class="tabela" data-csv="dados/graficos/quadro2.csv" data-ocultar="ano" data-renomear="anos da média:Anos da média"><summary>Ver os dados em tabela</summary><div class="conteudo">Carregando…</div></details>
@@ -115,7 +151,12 @@ nav.quadros a:hover span,nav.quadros a:focus-visible span{opacity:1}
 <span class="num">QUADRO 3 · ONDE CRESCEU</span>
 <h2>De 1999–2001 a 2023–2025, a taxa cresceu 176% nos centros locais e 129% nos centros sub-regionais, mas só 11% nas metrópoles e capitais regionais</h2>
 <p>Para ver onde a violência cresceu, os 1.794 municípios do Nordeste foram separados em três grupos, pela classificação das cidades do IBGE (REGIC 2018): 95 metrópoles e capitais regionais, 237 centros sub-regionais e de zona e 1.462 centros locais, as cidades pequenas que só atendem a si mesmas.</p>
-<figure><a href="img/quadro3.png" title="Abrir o gráfico em tamanho cheio"><img src="img/quadro3.png" alt="Barras horizontais com a variação da taxa: centros locais +176% (9,2 para 25,3), centros sub-regionais +129% (13,1 para 30,0), metrópoles e capitais +11% (33,1 para 36,8)."></a></figure>
+<figure class="viz">
+<p class="gtitulo">Nos centros locais, a taxa cresceu 176%; nas metrópoles, só 11%</p>
+<p class="gsub">Variação da taxa de mortes por agressão por 100 mil habitantes, de 1999–2001 a 2023–2025, Nordeste</p>
+<div class="area" id="g3" role="img" aria-label="Barras horizontais com a variação da taxa: centros locais +176% (9,2 para 25,3), centros sub-regionais +129% (13,1 para 30,0), metrópoles e capitais +11% (33,1 para 36,8)."></div>
+<p class="gnota">Passe o mouse ou toque no gráfico para ver os valores.</p>
+</figure>
 <div class="menu">
 <details><summary>Como ler este gráfico</summary><p>Cada barra é quanto a taxa do grupo cresceu, em porcentagem, do primeiro período (1999–2001) para o último (2023–2025); entre parênteses, a taxa nos dois períodos. As metrópoles continuam com a maior taxa (36,8); o que mudou é a distância. A taxa de cada grupo é a soma das mortes dividida pela soma das populações.</p></details>
 <details class="tabela" data-csv="dados/graficos/quadro3.csv" data-renomear="grupo:Grupo de cidades;variação (%):Variação (%)"><summary>Ver os dados em tabela</summary><div class="conteudo">Carregando…</div></details>
@@ -127,7 +168,13 @@ nav.quadros a:hover span,nav.quadros a:focus-visible span{opacity:1}
 <span class="num">QUADRO 4 · O PESO DE CADA GRUPO</span>
 <h2>A parte das mortes do Nordeste que acontece nas metrópoles caiu de 67% para 49%; nos centros locais, subiu de 20% para 31%</h2>
 <p>A mudança aparece também no peso de cada grupo: hoje, quase uma em cada três mortes por agressão do Nordeste acontece numa cidade pequena.</p>
-<figure><a href="img/quadro4.png" title="Abrir o gráfico em tamanho cheio"><img src="img/quadro4.png" alt="Duas barras empilhadas até 100%: em 1999–2001, metrópoles 67%, centros sub-regionais 14% e centros locais 20%; em 2023–2025, 49%, 20% e 31%."></a></figure>
+<figure class="viz">
+<p class="gtitulo">Os centros locais passaram de 20% para 31% das mortes do Nordeste</p>
+<p class="gsub">Mortes por agressão somadas nos 3 anos, por grupo de cidades, Nordeste</p>
+<div class="legenda"><span><i style="background:#4d4d4d"></i>Metrópoles e capitais</span><span><i style="background:#b3b3b3"></i>Centros sub-regionais</span><span><i style="background:#e0601f"></i>Centros locais</span></div>
+<div class="area" id="g4" role="img" aria-label="Duas barras empilhadas até 100%: em 1999–2001, metrópoles 67%, centros sub-regionais 14% e centros locais 20%; em 2023–2025, 49%, 20% e 31%."></div>
+<p class="gnota">Passe o mouse ou toque no gráfico para ver os valores.</p>
+</figure>
 <div class="menu">
 <details><summary>Como ler este gráfico</summary><p>Cada barra soma 100% das mortes por agressão do Nordeste nos 3 anos. Esta é uma divisão do total, não uma taxa: ela mostra onde estão as mortes, e o quadro anterior mostra o risco de cada grupo.</p></details>
 <details class="tabela" data-csv="dados/graficos/quadro4.csv" data-unidade="%" data-renomear="anos:Anos"><summary>Ver os dados em tabela</summary><div class="conteudo">Carregando…</div></details>
@@ -139,7 +186,12 @@ nav.quadros a:hover span,nav.quadros a:focus-visible span{opacity:1}
 <span class="num">QUADRO 5 · A QUEDA DEPOIS DO PICO</span>
 <h2>Depois do pico, a violência caiu, mas a queda chegou mais às metrópoles (−41%) do que aos centros locais (−20%)</h2>
 <p>As metrópoles chegaram ao pico antes, em 2012–2014, e caíram muito desde então. O interior chegou ao pico depois, em 2016–2018, e cai devagar. Por isso o Nordeste inteiro também cai mais devagar que o resto do Brasil: de 2016–2018 a 2023–2025, −30,8% contra −40,5%.</p>
-<figure><a href="img/quadro5.png" title="Abrir o gráfico em tamanho cheio"><img src="img/quadro5.png" alt="Gráfico de linha com três grupos: metrópoles sobem até 62,0 em 2012–2014 e caem para 36,8; centros sub-regionais chegam a 40,4 em 2016–2018 e caem para 30,0; centros locais chegam a 31,8 em 2016–2018 e caem para 25,3."></a></figure>
+<figure class="viz">
+<p class="gtitulo">Depois do pico, a queda chegou mais às metrópoles (−41%) que aos centros locais (−20%)</p>
+<p class="gsub">Mortes por agressão por 100 mil habitantes, média móvel de 3 anos, Nordeste, por grupo de cidades, 2001 a 2025</p>
+<div class="area" id="g5" role="img" aria-label="Gráfico de linha com três grupos: metrópoles sobem até 62,0 em 2012–2014 e caem para 36,8; centros sub-regionais chegam a 40,4 em 2016–2018 e caem para 30,0; centros locais chegam a 31,8 em 2016–2018 e caem para 25,3."></div>
+<p class="gnota">Passe o mouse ou toque no gráfico para ver os valores.</p>
+</figure>
 <div class="menu">
 <details><summary>Como ler este gráfico</summary><p>Média móvel de 3 anos de cada grupo de cidades. As anotações mostram o pico de cada grupo e quanto a taxa caiu dele até 2023–2025. A distância entre as linhas diminuiu: as metrópoles estão mais perto do interior do que estavam em 2001.</p></details>
 <details class="tabela" data-csv="dados/graficos/quadro5.csv" data-ocultar="ano" data-renomear="anos da média:Anos da média"><summary>Ver os dados em tabela</summary><div class="conteudo">Carregando…</div></details>
@@ -151,7 +203,16 @@ nav.quadros a:hover span,nav.quadros a:focus-visible span{opacity:1}
 <span class="num">QUADRO 6 · O MAPA DO INTERIOR</span>
 <h2>Os municípios do Nordeste com mais de 20 mortes por 100 mil passaram de 12% para 48%</h2>
 <p>No mapa, a mudança fica visível: em 1999–2001, as taxas altas estavam no litoral de Pernambuco e de Alagoas e no sertão pernambucano; em 2023–2025, cobrem boa parte do interior. A taxa subiu em 8 dos 9 estados; só Pernambuco caiu (55,0 → 36,2). O Piauí tem a menor taxa do Nordeste (19,7), mas ela foi multiplicada por 2,6 desde 1999–2001.</p>
-<figure><a href="img/quadro6.png" title="Abrir o gráfico em tamanho cheio"><img src="img/quadro6.png" alt="Dois mapas dos municípios do Nordeste. Em 1999–2001, quase todos estão em tons claros e as taxas altas se concentram em Pernambuco e Alagoas; em 2023–2025, os tons escuros cobrem boa parte do interior, do Maranhão à Bahia."></a></figure>
+<figure class="viz">
+<p class="gtitulo">Os municípios com mais de 20 mortes por 100 mil passaram de 12% para 48% do Nordeste</p>
+<p class="gsub">Mortes por agressão por 100 mil habitantes em cada município, 3 anos somados</p>
+<div class="area mapa" id="g6" role="img" aria-label="Dois mapas dos municípios do Nordeste. Em 1999–2001, quase todos estão em tons claros e as taxas altas se concentram em Pernambuco e Alagoas; em 2023–2025, os tons escuros cobrem boa parte do interior, do Maranhão à Bahia.">
+<div class="mapa-topo"><div class="botoes" aria-label="Escolha o período"></div><p class="mapa-resumo"></p></div>
+<div class="mapa-area"></div>
+<div class="legenda"></div>
+<p class="gnota">Mortes por 100 mil habitantes. Passe o mouse ou toque num município para ver o nome e as taxas.</p>
+</div>
+</figure>
 <div class="menu">
 <details><summary>Como ler este mapa</summary><p>Cada município tem a cor da sua taxa nos 3 anos somados, nas mesmas faixas nos dois mapas. Em cidades muito pequenas, poucas mortes já mudam a faixa; por isso o número do título conta municípios, e as conclusões usam a taxa dos grupos. Fernando de Noronha fica fora do quadro.</p></details>
 <details class="tabela" data-csv="dados/graficos/quadro6.csv" data-ocultar="cod7" data-renomear="municipio:Município;uf:UF" data-filtro="uf"><summary>Ver os dados em tabela</summary><div class="conteudo">Carregando…</div></details>
@@ -184,11 +245,13 @@ nav.quadros a:hover span,nav.quadros a:focus-visible span{opacity:1}
 <li>Mapa: IBGE, <a href="https://servicodados.ibge.gov.br/api/docs/malhas?versao=3">API de malhas</a> (municípios e estados do Nordeste), baixada em 12/12/2026.</li>
 </ul>
 <p><b>Indicador:</b> mortes por agressão ÷ população × 100 mil. A taxa de um grupo é a soma das mortes ÷ a soma das populações. Cada ano é a média móvel dos 3 anos que terminam nele.</p>
-<p><b>Como foi feito:</b> <a href="https://github.com/Nazin-dev/violencia-nordeste/blob/main/metodologia.md">metodologia</a> (fontes, checagem e decisões) e <a href="https://github.com/Nazin-dev/violencia-nordeste/blob/main/trabalho-final-nailton.ipynb">notebook</a> que refaz todos os números e gráficos desta página (<a href="https://colab.research.google.com/github/Nazin-dev/violencia-nordeste/blob/main/trabalho-final-nailton.ipynb">abrir no Colab</a>). Os dados de cada gráfico estão em <a href="https://github.com/Nazin-dev/violencia-nordeste/tree/main/dados/graficos">dados/graficos</a>.</p>
-<p><b>Autoria e uso de IA:</b> Nailton, Tópicos Especiais I, IFPI Campus São Raimundo Nonato, 2026. Meus são a motivação, o tema, a pergunta, o público, o recorte, a ideia de comparar o Nordeste com o resto do Brasil e as capitais com o interior, e todas as escolhas entre as opções apresentadas. O Claude (Anthropic) pesquisou as bases de dados e as regras de cada etapa, apresentou opções com uma recomendação para eu decidir, escreveu e conferiu o código do notebook e redigiu os textos a partir das minhas respostas e decisões. A responsabilidade pelo conteúdo é minha.</p>
+<p><b>Como foi feito:</b> <a href="https://github.com/Nazin-dev/violencia-nordeste/blob/main/metodologia.md">metodologia</a> (fontes, checagem e decisões) e <a href="https://github.com/Nazin-dev/violencia-nordeste/blob/main/trabalho-final-nailton.ipynb">notebook</a> que refaz todos os números desta página (<a href="https://colab.research.google.com/github/Nazin-dev/violencia-nordeste/blob/main/trabalho-final-nailton.ipynb">abrir no Colab</a>). O notebook grava os dados de cada gráfico em <a href="https://github.com/Nazin-dev/violencia-nordeste/tree/main/dados/graficos">dados/graficos</a>, e a página desenha os gráficos a partir desses arquivos com a biblioteca D3 (<a href="https://github.com/Nazin-dev/violencia-nordeste/blob/main/graficos.js">graficos.js</a>).</p>
+<p><b>Autoria e uso de IA:</b> Nailton, Tópicos Especiais I, IFPI Campus São Raimundo Nonato, 2026. Meus são a motivação, o tema, a pergunta, o público, o recorte, a ideia de comparar o Nordeste com o resto do Brasil e as capitais com o interior, e todas as escolhas entre as opções apresentadas. O Claude (Anthropic) pesquisou as bases de dados e as regras de cada etapa, apresentou opções com uma recomendação para eu decidir, escreveu e conferiu o código do notebook e dos gráficos e redigiu os textos a partir das minhas respostas e decisões. A responsabilidade pelo conteúdo é minha.</p>
 </section>
 
 </main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="graficos.js?v=2"></script>
 <script>
 function lerCSV(texto){
   const linhas=[];let campo="",linha=[],aspas=false;
@@ -209,7 +272,7 @@ function celula(v,unidade){
 async function montar(d){
   const caixa=d.querySelector(".conteudo");
   try{
-    const r=await fetch(d.dataset.csv);if(!r.ok)throw new Error(r.status);
+    const r=await fetch(d.dataset.csv,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);
     let [cab,...linhas]=lerCSV(await r.text());
     const ocultar=(d.dataset.ocultar||"").split(",").filter(Boolean);
     const nomes=Object.fromEntries((d.dataset.renomear||"").split(";").filter(Boolean).map(s=>s.split(":")));
