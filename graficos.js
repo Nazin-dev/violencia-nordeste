@@ -46,7 +46,7 @@
   // ---------- Linhas no tempo (quadros 2 e 5) ----------
   function linhas(sel, csv, series, anotacoes, yMax) {
     const { el, svg, W, H, estreito } = base(sel, 380, 320);
-    const m = { t: 14, r: estreito ? 92 : 150, b: estreito ? 30 : 46, l: 36 };
+    const m = { t: 14, r: estreito ? 92 : 150, b: estreito ? 30 : 52, l: 36 };
     const dados = csv.map((d) => {
       const o = { ano: +d.ano, janela: d["anos da média"] };
       series.forEach((s) => (o[s.col] = +d[s.col]));
