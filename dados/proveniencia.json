@@ -1118,5 +1118,21 @@
     "consultado_em": "2026-12-07T17:36:13-03:00",
     "bytes": 1416758,
     "sha256": "6b01f4edfa3922cdbcbe46789b1c436a862fee63f9b1f5a712362000dc784f21"
+  },
+  "malha_nordeste_municipio": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/regioes/2?formato=application/vnd.geo%2Bjson&qualidade=intermediaria&intrarregiao=municipio"
+    },
+    "consultado_em": "2026-12-12T15:00:41-03:00",
+    "bytes": 2662895,
+    "sha256": "bb7bda50fe3f457a7bcc3db2eb743187aae13b9b99a1eee4c771863f47bc5869"
+  },
+  "malha_nordeste_uf": {
+    "fonte": {
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/regioes/2?formato=application/vnd.geo%2Bjson&qualidade=intermediaria&intrarregiao=UF"
+    },
+    "consultado_em": "2026-12-12T15:00:41-03:00",
+    "bytes": 81637,
+    "sha256": "32b0d90b28918682e88143e2edb18f91eb40fafd716dae938eb18587c018910c"
   }
 }
