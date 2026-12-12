@@ -1,6 +1,6 @@
 # Metodologia
 
-**Trabalho:** A violência letal no Nordeste foi para o interior: +176% nas cidades pequenas, +11% nas capitais
+**Trabalho:** A violência letal no Nordeste cresceu mais no interior: +176% nas cidades pequenas, +11% nas metrópoles
 **Autor:** Nailton · Tópicos Especiais I, IFPI/SRN, 2026.2
 **Página:** https://nazin-dev.github.io/violencia-nordeste/
 
